@@ -66,5 +66,5 @@ Then choose a file, click **Send**, and click **Accept** in the Receiver window.
 | `protocol.py` | Length-prefixed JSON messages |
 | `config.py` | Ports, limits, timeouts |
 | `test_dropspot.py` | Automated tests |
-| |`DropSpot_Report.docx` | Project report |
+| `DropSpot_Report.docx` | Project report |
 | `DropSpot_TS.docx` | Technical specification |
